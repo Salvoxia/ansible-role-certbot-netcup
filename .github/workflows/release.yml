@@ -40,6 +40,7 @@ jobs:
           - debian13
           - ubuntu2204
           - ubuntu2404
+          - ubuntu2604
         ansible_core_version:
           - latest
     steps:
